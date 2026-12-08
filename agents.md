@@ -18,6 +18,7 @@ Code lives in `custom_components/fayna_ses`.
 
 ## Workflow
 
+- The root `.python-version` selects Python for local tooling and GitHub Actions.
 - Use `uv` with the public PyPI registry and keep `uv.lock` synchronized.
 - Apply the `readable-py` skill to Python changes: short focused functions, clear names, and flat control flow.
 - Run `scripts/lint` after Python changes and `scripts/test` before finishing.
